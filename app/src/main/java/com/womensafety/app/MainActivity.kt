@@ -16,6 +16,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var fabMic: FloatingActionButton
     private lateinit var tvStatus: TextView
     private lateinit var btnSettings: Button
+    private lateinit var btnAbout: Button
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -24,6 +25,7 @@ class MainActivity : AppCompatActivity() {
         fabMic = findViewById(R.id.fabMic)
         tvStatus = findViewById(R.id.tvStatus)
         btnSettings = findViewById(R.id.btnSettings)
+        btnAbout = findViewById(R.id.btnAbout)
 
         emergencyManager = EmergencyManager(this)
         locationHelper = LocationHelper(this)
@@ -49,6 +51,10 @@ class MainActivity : AppCompatActivity() {
 
         btnSettings.setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
+        }
+
+        btnAbout.setOnClickListener {
+            startActivity(Intent(this, AboutActivity::class.java))
         }
     }
 

@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+id btnAbout
+id btnSave
+id btnSettings
+id etPhone
+id fabMic
+id spinnerLang
+id tvStatus
+layout activity_about
+layout activity_main
+layout activity_settings
+string app_name

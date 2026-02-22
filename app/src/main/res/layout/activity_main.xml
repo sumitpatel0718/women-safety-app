@@ -42,6 +42,15 @@
         android:layout_height="wrap_content"
         android:text="Settings / Setup Emergency Contact"
         android:backgroundTint="#2196F3"
+        android:layout_marginBottom="16dp"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnAbout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About Creator"
+        android:backgroundTint="#9C27B0"
         android:textColor="#FFFFFF" />
 
 </LinearLayout>

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.womensafety.app-mergeDebugResources-32:/layout/activity_about.xml",
+        "source": "com.womensafety.app-main-35:/layout/activity_about.xml"
+    },
+    {
+        "merged": "com.womensafety.app-mergeDebugResources-32:/layout/activity_main.xml",
+        "source": "com.womensafety.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.womensafety.app-mergeDebugResources-32:/layout/activity_settings.xml",
+        "source": "com.womensafety.app-main-35:/layout/activity_settings.xml"
+    }
+]

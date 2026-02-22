@@ -1,0 +1,372 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:2:1-35:12
+MERGED from [androidx.databinding:viewbinding:8.1.4] C:\Users\sumit\.gradle\caches\8.13\transforms\0521d1f137ea03bd0666b7a055c2c701\transformed\viewbinding-8.1.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\sumit\.gradle\caches\8.13\transforms\66815efbf8f32320bbc336fd4795f72f\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\sumit\.gradle\caches\8.13\transforms\2b4b7365c0fb73f8cbe7f377fe95ce26\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\0b9ff3ae6b22e1265b9283c0e482088c\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\c393807770b67e88bd760af5c72515a8\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.ai.client.generativeai:generativeai:0.4.0] C:\Users\sumit\.gradle\caches\8.13\transforms\319a9176c1e6718e06e4239db479d0b1\transformed\generativeai-0.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4a2bfc807451e827dc68396c740fe18a\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\d0ddbc2b03d3a009f8459a2a4af72404\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e3855b7e0d6b062f58f777a054fed205\transformed\play-services-location-21.1.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\sumit\.gradle\caches\8.13\transforms\b2e6cd0d8a7a5597d0ba987800e7d2b6\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4da31c7e4f45b6645dfc200e77b1f6d8\transformed\play-services-basement-18.1.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\sumit\.gradle\caches\8.13\transforms\975a819278d8dc32da45028397adc690\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\sumit\.gradle\caches\8.13\transforms\c38af162412cf7cd176caa53dd1855f8\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\7486b4795e5e45c34c5207e3e3f22d19\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\fe73cd4be3167bcdd1fdbc1c76e8398a\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\50b4646e6667989e8402c46752fb1c3a\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\52614f6f20b9a61307a351f4f6792dac\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\f6504defdc29b3120c95879fb5233f84\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e7d51ab2b99ab39b1a62ee8c53e32fbf\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\c17ba8b41dd9882334b85fb27f4039ce\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\47babe189b0b3b9a7befca3fefe3397e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\ad0c43540f3851a00a5fc680c9340419\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\90f740756677876218267c22788ee24d\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\fa530fc8c0dfa080500b709189cc7734\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.ai.client.generativeai:common:0.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\d74722af6e820535866b23d6e868e83f\transformed\common-0.3.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d696933b9f03e8630055e7c0841344bd\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\35d1af008c47ca34705f72567d14f162\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\ddf1328d1b7f8aec22882b69d36f294e\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d8d3297e49880fb8f4b4aac135cc6f1f\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\dbe4ce10e83031b3487f4286ce28f2dc\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\f5201c0980851d3c25e68c8c6866d28e\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\20668720e71c4c621d7d455cb0b6cfe5\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\37000ad7bb4a6110556b27c762b5f64f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\8ab4c74315c9d9e412a1c5a7e2ce4f4b\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\137c53da4384895526d4d84d47bf42fc\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7823bc67a2632aa4f56b423eb6b8ffd3\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d655634cb8587032958798c26a5b8b02\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\e2c6895cc60832aa416421c4aa2aee08\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\42e6dc939d7b58a60ccf53080ea2ec26\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\b5ffa82631bf49a5841be6765861e21e\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7db838d01d03aab976e6dff087b4cc89\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e4d07c66742a72fa0e7937e51c08fa0e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\435a2dc1c1e575ddf08f0ce24c67be53\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:3:5-34
+		INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:5:5-71
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:5:22-68
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:7:5-81
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:7:22-78
+uses-permission#android.permission.CALL_PHONE
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:8:5-69
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:8:22-66
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:9:5-67
+MERGED from [com.google.ai.client.generativeai:generativeai:0.4.0] C:\Users\sumit\.gradle\caches\8.13\transforms\319a9176c1e6718e06e4239db479d0b1\transformed\generativeai-0.4.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.ai.client.generativeai:generativeai:0.4.0] C:\Users\sumit\.gradle\caches\8.13\transforms\319a9176c1e6718e06e4239db479d0b1\transformed\generativeai-0.4.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.ai.client.generativeai:common:0.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\d74722af6e820535866b23d6e868e83f\transformed\common-0.3.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.ai.client.generativeai:common:0.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\d74722af6e820535866b23d6e868e83f\transformed\common-0.3.0\AndroidManifest.xml:22:5-67
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:9:22-64
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:10:5-75
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:10:22-72
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:11:5-76
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:11:22-74
+application
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:13:5-33:19
+INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:13:5-33:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\sumit\.gradle\caches\8.13\transforms\66815efbf8f32320bbc336fd4795f72f\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\sumit\.gradle\caches\8.13\transforms\66815efbf8f32320bbc336fd4795f72f\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\sumit\.gradle\caches\8.13\transforms\2b4b7365c0fb73f8cbe7f377fe95ce26\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\sumit\.gradle\caches\8.13\transforms\2b4b7365c0fb73f8cbe7f377fe95ce26\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e3855b7e0d6b062f58f777a054fed205\transformed\play-services-location-21.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e3855b7e0d6b062f58f777a054fed205\transformed\play-services-location-21.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\sumit\.gradle\caches\8.13\transforms\b2e6cd0d8a7a5597d0ba987800e7d2b6\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\sumit\.gradle\caches\8.13\transforms\b2e6cd0d8a7a5597d0ba987800e7d2b6\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4da31c7e4f45b6645dfc200e77b1f6d8\transformed\play-services-basement-18.1.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4da31c7e4f45b6645dfc200e77b1f6d8\transformed\play-services-basement-18.1.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d655634cb8587032958798c26a5b8b02\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d655634cb8587032958798c26a5b8b02\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\e2c6895cc60832aa416421c4aa2aee08\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\e2c6895cc60832aa416421c4aa2aee08\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:16:9-41
+	android:icon
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:15:9-58
+	android:allowBackup
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:14:9-35
+	android:theme
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:18:9-65
+activity#com.womensafety.app.MainActivity
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:19:9-26:20
+	android:exported
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:21:13-36
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:20:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:22:13-25:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:24:17-77
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:24:27-74
+activity#com.womensafety.app.SettingsActivity
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:27:9-29:40
+	android:exported
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:29:13-37
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:28:13-45
+activity#com.womensafety.app.AboutActivity
+ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:30:9-32:40
+	android:exported
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml:31:13-42
+uses-sdk
+INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.1.4] C:\Users\sumit\.gradle\caches\8.13\transforms\0521d1f137ea03bd0666b7a055c2c701\transformed\viewbinding-8.1.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.1.4] C:\Users\sumit\.gradle\caches\8.13\transforms\0521d1f137ea03bd0666b7a055c2c701\transformed\viewbinding-8.1.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\sumit\.gradle\caches\8.13\transforms\66815efbf8f32320bbc336fd4795f72f\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\sumit\.gradle\caches\8.13\transforms\66815efbf8f32320bbc336fd4795f72f\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\sumit\.gradle\caches\8.13\transforms\2b4b7365c0fb73f8cbe7f377fe95ce26\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\sumit\.gradle\caches\8.13\transforms\2b4b7365c0fb73f8cbe7f377fe95ce26\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\0b9ff3ae6b22e1265b9283c0e482088c\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\0b9ff3ae6b22e1265b9283c0e482088c\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\c393807770b67e88bd760af5c72515a8\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\c393807770b67e88bd760af5c72515a8\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.ai.client.generativeai:generativeai:0.4.0] C:\Users\sumit\.gradle\caches\8.13\transforms\319a9176c1e6718e06e4239db479d0b1\transformed\generativeai-0.4.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.ai.client.generativeai:generativeai:0.4.0] C:\Users\sumit\.gradle\caches\8.13\transforms\319a9176c1e6718e06e4239db479d0b1\transformed\generativeai-0.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4a2bfc807451e827dc68396c740fe18a\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4a2bfc807451e827dc68396c740fe18a\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\d0ddbc2b03d3a009f8459a2a4af72404\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\d0ddbc2b03d3a009f8459a2a4af72404\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e3855b7e0d6b062f58f777a054fed205\transformed\play-services-location-21.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e3855b7e0d6b062f58f777a054fed205\transformed\play-services-location-21.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\sumit\.gradle\caches\8.13\transforms\b2e6cd0d8a7a5597d0ba987800e7d2b6\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\sumit\.gradle\caches\8.13\transforms\b2e6cd0d8a7a5597d0ba987800e7d2b6\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4da31c7e4f45b6645dfc200e77b1f6d8\transformed\play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4da31c7e4f45b6645dfc200e77b1f6d8\transformed\play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\sumit\.gradle\caches\8.13\transforms\975a819278d8dc32da45028397adc690\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\sumit\.gradle\caches\8.13\transforms\975a819278d8dc32da45028397adc690\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\sumit\.gradle\caches\8.13\transforms\c38af162412cf7cd176caa53dd1855f8\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\sumit\.gradle\caches\8.13\transforms\c38af162412cf7cd176caa53dd1855f8\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\7486b4795e5e45c34c5207e3e3f22d19\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\7486b4795e5e45c34c5207e3e3f22d19\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\fe73cd4be3167bcdd1fdbc1c76e8398a\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\fe73cd4be3167bcdd1fdbc1c76e8398a\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\50b4646e6667989e8402c46752fb1c3a\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\50b4646e6667989e8402c46752fb1c3a\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\52614f6f20b9a61307a351f4f6792dac\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\52614f6f20b9a61307a351f4f6792dac\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\f6504defdc29b3120c95879fb5233f84\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\f6504defdc29b3120c95879fb5233f84\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e7d51ab2b99ab39b1a62ee8c53e32fbf\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e7d51ab2b99ab39b1a62ee8c53e32fbf\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\c17ba8b41dd9882334b85fb27f4039ce\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\c17ba8b41dd9882334b85fb27f4039ce\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\47babe189b0b3b9a7befca3fefe3397e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\47babe189b0b3b9a7befca3fefe3397e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\ad0c43540f3851a00a5fc680c9340419\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\ad0c43540f3851a00a5fc680c9340419\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\90f740756677876218267c22788ee24d\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\90f740756677876218267c22788ee24d\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\fa530fc8c0dfa080500b709189cc7734\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\fa530fc8c0dfa080500b709189cc7734\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.ai.client.generativeai:common:0.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\d74722af6e820535866b23d6e868e83f\transformed\common-0.3.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.ai.client.generativeai:common:0.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\d74722af6e820535866b23d6e868e83f\transformed\common-0.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d696933b9f03e8630055e7c0841344bd\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d696933b9f03e8630055e7c0841344bd\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\35d1af008c47ca34705f72567d14f162\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\35d1af008c47ca34705f72567d14f162\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\ddf1328d1b7f8aec22882b69d36f294e\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\ddf1328d1b7f8aec22882b69d36f294e\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d8d3297e49880fb8f4b4aac135cc6f1f\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d8d3297e49880fb8f4b4aac135cc6f1f\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\dbe4ce10e83031b3487f4286ce28f2dc\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\dbe4ce10e83031b3487f4286ce28f2dc\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\f5201c0980851d3c25e68c8c6866d28e\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\f5201c0980851d3c25e68c8c6866d28e\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\20668720e71c4c621d7d455cb0b6cfe5\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\20668720e71c4c621d7d455cb0b6cfe5\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\37000ad7bb4a6110556b27c762b5f64f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\37000ad7bb4a6110556b27c762b5f64f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\8ab4c74315c9d9e412a1c5a7e2ce4f4b\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\8ab4c74315c9d9e412a1c5a7e2ce4f4b\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\137c53da4384895526d4d84d47bf42fc\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\137c53da4384895526d4d84d47bf42fc\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7823bc67a2632aa4f56b423eb6b8ffd3\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7823bc67a2632aa4f56b423eb6b8ffd3\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d655634cb8587032958798c26a5b8b02\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\d655634cb8587032958798c26a5b8b02\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\e2c6895cc60832aa416421c4aa2aee08\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\e2c6895cc60832aa416421c4aa2aee08\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\42e6dc939d7b58a60ccf53080ea2ec26\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\42e6dc939d7b58a60ccf53080ea2ec26\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\b5ffa82631bf49a5841be6765861e21e\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\b5ffa82631bf49a5841be6765861e21e\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7db838d01d03aab976e6dff087b4cc89\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7db838d01d03aab976e6dff087b4cc89\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e4d07c66742a72fa0e7937e51c08fa0e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\e4d07c66742a72fa0e7937e51c08fa0e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\435a2dc1c1e575ddf08f0ce24c67be53\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\sumit\.gradle\caches\8.13\transforms\435a2dc1c1e575ddf08f0ce24c67be53\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\sumit\OneDrive\Desktop\women-safety-app\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\e2c6895cc60832aa416421c4aa2aee08\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\sumit\.gradle\caches\8.13\transforms\e2c6895cc60832aa416421c4aa2aee08\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\sumit\.gradle\caches\8.13\transforms\7eac13503b97429062add9b065aabcf3\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\eb3d216abace8f770758aa0578b63f3c\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4da31c7e4f45b6645dfc200e77b1f6d8\transformed\play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4da31c7e4f45b6645dfc200e77b1f6d8\transformed\play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\sumit\.gradle\caches\8.13\transforms\4da31c7e4f45b6645dfc200e77b1f6d8\transformed\play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.womensafety.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.womensafety.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\sumit\.gradle\caches\8.13\transforms\0a2ad05d03ebda604f91be16b045ace1\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sumit\.gradle\caches\8.13\transforms\4ab66789112617c1ac1aa2ca120864eb\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sumit\.gradle\caches\8.13\transforms\34093ef320e164c17039a537f8f8acbe\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

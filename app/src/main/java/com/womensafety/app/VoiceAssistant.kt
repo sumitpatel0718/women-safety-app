@@ -8,6 +8,10 @@ import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
 import android.speech.tts.TextToSpeech
 import java.util.Locale
+import com.google.ai.client.generativeai.GenerativeModel
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 
 class VoiceAssistant(private val context: Context, private val onDangerDetected: () -> Unit, private val onListeningStatus: (Boolean, String) -> Unit) : RecognitionListener, TextToSpeech.OnInitListener {
 
@@ -85,7 +89,7 @@ class VoiceAssistant(private val context: Context, private val onDangerDetected:
     override fun onEvent(eventType: Int, params: Bundle?) {}
 
     private fun processText(text: String) {
-        val criticalKeywords = listOf("danger", "help", "bachao", "save me", "emergency")
+        val criticalKeywords = listOf("danger", "help", "bachao", "save me", "emergency", "डेंजर", "बचाओ", "मदद", "खतरा")
         var isDanger = false
 
         for (keyword in criticalKeywords) {
@@ -99,13 +103,25 @@ class VoiceAssistant(private val context: Context, private val onDangerDetected:
             speak("Emergency sequence initiated.")
             onDangerDetected()
         } else {
-            // Basic chatbot response
-            val response = when {
-                text.contains("hello") || text.contains("hi") -> "Hello! I am your safety assistant. Say danger if you need help."
-                text.contains("how are you") -> "I am here to keep you safe."
-                else -> "I understand. Say danger to trigger an emergency alert."
+            CoroutineScope(Dispatchers.IO).launch {
+                try {
+                    val generativeModel = GenerativeModel(
+                        modelName = "gemini-3-flash-preview",
+                        apiKey = "AIzaSyBnyEjA9s6pPFkjvbQXdPPNFuKcsoEJyT8"
+                    )
+                    val response = generativeModel.generateContent(
+                        "You are a helpful women safety voice assistant. Keep your response short, conversational, and direct, suitable for voice output. Respond to this: $text"
+                    )
+                    val replyText = response.text ?: "I am here."
+                    CoroutineScope(Dispatchers.Main).launch {
+                        speak(replyText)
+                    }
+                } catch (e: Exception) {
+                    CoroutineScope(Dispatchers.Main).launch {
+                        speak("I could not generate a response, but I am still actively listening for danger.")
+                    }
+                }
             }
-            speak(response)
         }
     }
 
